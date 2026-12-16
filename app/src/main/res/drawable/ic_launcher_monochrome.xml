@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 4 OSee-proportioned scanner corners -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M31.08,43.46 L31.08,40.92 Q31.08,31.08 40.92,31.08 L43.46,31.08"
+        android:strokeWidth="5.9"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M64.54,31.08 L67.08,31.08 Q76.92,31.08 76.92,40.92 L76.92,43.46"
+        android:strokeWidth="5.9"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M76.92,64.54 L76.92,67.08 Q76.92,76.92 67.08,76.92 L64.54,76.92"
+        android:strokeWidth="5.9"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43.46,76.92 L40.92,76.92 Q31.08,76.92 31.08,67.08 L31.08,64.54"
+        android:strokeWidth="5.9"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- 2 bold rounded clock hands (no center dot) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54.0,42.61 L54.0,55.13 L46.36,61.10"
+        android:strokeWidth="5.6"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
