@@ -14,11 +14,7 @@
 ## Screenshots
 
 <p align="center">
-  <img src="assets/screenshots-overview.png" alt="Owake dark mode screens: Alarms, Edit Alarm, Missions, and Settings with App Icon picker" width="100%" />
-</p>
-
-<p align="center">
-  <img src="assets/screenshots-themes.png" alt="Owake Dark Mode and Light Mode comparison" width="88%" />
+  <img src="assets/screenshots-overview.png" alt="Owake screens: Alarms, Edit Alarm, Missions, Scan Mission, and Settings" width="100%" />
 </p>
 
 ## Features
